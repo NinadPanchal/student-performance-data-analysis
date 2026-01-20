@@ -57,12 +57,11 @@ E,92,20
 	1.	Clone the repository
 	2.	Install dependencies:
 
-pip install pandas matplotlib
+      pip install pandas matplotlib
 
+3.	Run the script:
 
-	3.	Run the script:
-
-python main.py
+  	    python main.py
 
 
 
